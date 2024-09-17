@@ -15,7 +15,7 @@
 ---
 
 ### **Giới thiệu**
-Bài tập này yêu cầu xây dựng một ứng dụng quản lý sinh viên bằng ngôn ngữ Java với giao diện JavaFX. Ứng dụng sẽ hỗ trợ các chức năng cơ bản như quản lý sinh viên, môn học, đăng ký môn học, nhập điểm, và lưu trữ dữ liệu xuống file nhị phân.
+Đây là một dự án xây dựng một ứng dụng quản lý sinh viên bằng ngôn ngữ Java với giao diện JavaFX. Ứng dụng sẽ hỗ trợ các chức năng cơ bản như quản lý sinh viên, môn học, đăng ký môn học, nhập điểm, và lưu trữ dữ liệu xuống file nhị phân.
 
 ---
 
@@ -75,7 +75,7 @@ Bài tập này yêu cầu xây dựng một ứng dụng quản lý sinh viên 
 
 ### **Tùy chọn nâng cao**
 
-- Sinh viên có thể phát triển thêm các chức năng như:
+- Có thể phát triển thêm các chức năng như:
   - Thống kê điểm trung bình của toàn bộ sinh viên.
   - Sắp xếp danh sách sinh viên theo điểm trung bình hoặc theo tên.
   - Xuất dữ liệu ra file CSV hoặc Excel.
