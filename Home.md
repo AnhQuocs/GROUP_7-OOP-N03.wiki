@@ -2,7 +2,7 @@
 
 ## **Mục lục**
 1. [Giới thiệu](#giới-thiệu)
-2. [Yêu cầu bài tập](#yêu-cầu-bài-tập)
+2. [Mục tiêu cần đạt của dự án](#mục-tiêu-cần-đạt-của-dự-án)
 3. [Chức năng ứng dụng](#chức-năng-ứng-dụng)
    - [Quản lý sinh viên](#quản-lý-sinh-viên)
    - [Quản lý môn học](#quản-lý-môn-học)
@@ -19,7 +19,7 @@ Bài tập này yêu cầu xây dựng một ứng dụng quản lý sinh viên 
 
 ---
 
-### **Yêu cầu bài tập**
+### **Mục tiêu cần đạt của dự án**
 
 1. **Giao diện**: 
    - Ứng dụng sử dụng giao diện đồ họa JavaFX.
