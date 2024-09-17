@@ -21,8 +21,8 @@
 ---
 
 ### **Thành viên nhóm**
-   - **Bùi Anh Quốc: **Phát triển ứng dụng toàn diện.
-   - **Trần Anh Tú: **
+   - **Bùi Anh Quốc** Phát triển ứng dụng toàn diện.
+   - **Trần Anh Tú**
 
 ---
 
