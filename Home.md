@@ -1,4 +1,4 @@
-### **Wiki: Ứng dụng quản lý sinh viên Nhóm 7-OOP-N03**
+### **Ứng dụng quản lý sinh viên**
 
 ## **Mục lục**
 1. [Giới thiệu](#giới-thiệu)
@@ -21,7 +21,7 @@
 ---
 
 ### **Thành viên nhóm**
-   - **Bùi Anh Quốc** Phát triển ứng dụng toàn diện.
+   - **Bùi Anh Quốc**: Phát triển ứng dụng toàn diện.
    - **Trần Anh Tú**
 
 ---
