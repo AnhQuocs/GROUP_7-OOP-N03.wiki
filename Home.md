@@ -1,4 +1,4 @@
-### **Wiki: Ứng dụng quản lý sinh viên**
+### **Ứng dụng quản lý sinh viên**
 
 ## **Mục lục**
 1. [Giới thiệu](#giới-thiệu)
