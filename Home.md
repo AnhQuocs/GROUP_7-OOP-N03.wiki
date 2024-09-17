@@ -2,20 +2,27 @@
 
 ## **Mục lục**
 1. [Giới thiệu](#giới-thiệu)
-2. [Mục tiêu cần đạt của dự án](#mục-tiêu-cần-đạt-của-dự-án)
-3. [Chức năng ứng dụng](#chức-năng-ứng-dụng)
+2. [Thành viên nhóm](#thành-viên-nhóm)
+3. [Mục tiêu cần đạt của dự án](#mục-tiêu-cần-đạt-của-dự-án)
+4. [Chức năng ứng dụng](#chức-năng-ứng-dụng)
    - [Quản lý sinh viên](#quản-lý-sinh-viên)
    - [Quản lý môn học](#quản-lý-môn-học)
    - [Đăng ký môn học](#đăng-ký-môn-học)
    - [Nhập điểm sinh viên](#nhập-điểm-sinh-viên)
-4. [Xử lý dữ liệu](#xử-lý-dữ-liệu)
-5. [Tùy chọn nâng cao](#tùy-chọn-nâng-cao)
-6. [Hướng dẫn cài đặt và chạy chương trình](#hướng-dẫn-cài-đặt-và-chạy-chương-trình)
+5. [Xử lý dữ liệu](#xử-lý-dữ-liệu)
+6. [Tùy chọn nâng cao](#tùy-chọn-nâng-cao)
+7. [Hướng dẫn cài đặt và chạy chương trình](#hướng-dẫn-cài-đặt-và-chạy-chương-trình)
 
 ---
 
 ### **Giới thiệu**
 Đây là một dự án xây dựng một ứng dụng quản lý sinh viên bằng ngôn ngữ Java với giao diện JavaFX. Ứng dụng sẽ hỗ trợ các chức năng cơ bản như quản lý sinh viên, môn học, đăng ký môn học, nhập điểm, và lưu trữ dữ liệu xuống file nhị phân.
+
+---
+
+### **Thành viên nhóm**
+   - Bùi Anh Quốc
+   - Trần Anh Tú
 
 ---
 
